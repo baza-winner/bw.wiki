@@ -4,6 +4,7 @@
 bw install rootCert
 ```
 
-https://wiki.wmtransfer.com/projects/webmoney/wiki/Installing_root_certificate_in_Mozilla_Firefox
+## Firefox на macOS
+Для Firefox на macOS необходимо добавить корневой сертификат вручную, следуя [инструкции](https://wiki.wmtransfer.com/projects/webmoney/wiki/Installing_root_certificate_in_Mozilla_Firefox)
 
 
