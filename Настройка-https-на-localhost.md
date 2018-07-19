@@ -3,9 +3,9 @@
 bw install rootCert
 ```
 
-## Firefox
+## Firefox (или Chrome в Ubuntu)
 
-Если позже был установлен Firefox, то после этого нужно выполнить команду
+Если позже был установлен Firefox (или Chrome в Ubuntu), то после этого нужно выполнить команду
 ```
 bw install rootCert -f
 ``` 
